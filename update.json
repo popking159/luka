@@ -1,5 +1,6 @@
 {
-    "version": "2.0",
-    "changelog": "- all images in one ipk \n- add more fixes",
-    "script_url": "https://raw.githubusercontent.com/popking159/luka/main/myinstaller.sh"
+  "version": "2.0",
+  "ipk_url": "https://raw.githubusercontent.com/popking159/luka/main/enigma2-plugin-skins-luka_2.0_all.ipk",
+  "script_url": "https://raw.githubusercontent.com/popking159/luka/main/myinstaller.sh",
+  "changelog": "- Universal Luka v2.0 skin supporting OpenATV, EGAMI, OpenBH, OpenViX, and OpenPLi\n- Full FHD (1920x1080) and WQHD (2560x1440) support across all images\n- On-install XML compilation, image logo cleanup, and on-demand WQHD asset generation\n- Added DAB+ radio support and fixed ChannelSelection, Setup, and Wizard screens"
 }
