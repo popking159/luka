@@ -1,1 +1,5 @@
-
+{
+    "version": "2.0",
+    "changelog": "- all images in one ipk \n- add more fixes",
+    "script_url": "https://raw.githubusercontent.com/popking159/luka/main/myinstaller.sh"
+}
