@@ -11,7 +11,7 @@ PACKAGE_NAME="enigma2-plugin-skins-luka"
 SKIN_DIR="/usr/share/enigma2/Luka"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/Luka"
 UPDATE_JSON_URL="https://raw.githubusercontent.com/popking159/luka/main/update.json"
-DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/luka/main/enigma2-plugin-skins-luka_2.1_all.ipk"
+DEFAULT_IPK_URL="https://raw.githubusercontent.com/popking159/luka/main/enigma2-plugin-skins-luka_2.2.0_all.ipk"
 
 TMP_DIR="/var/volatile/tmp"
 [ -d "$TMP_DIR" ] || TMP_DIR="/tmp"
